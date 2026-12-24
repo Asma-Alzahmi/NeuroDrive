@@ -25,8 +25,6 @@ If GitHub shows a file preview without a video player, choose **View raw** to op
 ## Run
 Open index.html. Increase steps per frame to accelerate training. Test agent disables exploration and updates. Export weights to preserve a policy. Import starts evaluation with those weights; optimizer/replay state is not preserved.
 
-## Deploy
-Create a public GitHub repository, upload the contents of this directory to its root, then choose Settings → Pages → Deploy from a branch → main → /(root). Add the resulting URL to your repository description.
 
 ## Limitations
 Educational implementation using plain JavaScript, fixed speed and point collision detection. Training is stochastic; convergence and transfer to new tracks are not guaranteed. The graph shows training returns, not independent evaluation. No benchmark results are included. The model uses sequential replay-sample SGD rather than a vectorized optimizer. Best lap and lap count include evaluation runs.
